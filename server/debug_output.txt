@@ -1,0 +1,9 @@
+--- Firebase Key Debug ---
+Private Key Loaded. Length: 1707
+Processed Key Length: 1707
+First 50 chars (raw): "\"-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9"
+First 50 chars (processed): "\"-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9"
+WARNING: Key contains double quotes!
+ERROR: Key does not start with header!
+Attempting initialization...
+SUCCESS: Firebase Admin Initialized!
