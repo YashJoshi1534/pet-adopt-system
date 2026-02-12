@@ -20,7 +20,6 @@ logs/
 # Build Output
 dist/
 build/
-out/
 
 # IDE/Editor
 .vscode/
@@ -28,14 +27,12 @@ out/
 *.swp
 *.swo
 .DS_Store
+*.tsbuildinfo
 
 # Testing
 coverage/
 
-# Start-up file
-server/dist/
-client/dist/
-
-# Artifacts
-.gemini/
-.antigravity/
+# Misc
+tsc_errors.log
+tsc_log.txt
+debug_output.txt

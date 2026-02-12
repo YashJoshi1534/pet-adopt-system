@@ -2,6 +2,7 @@ import mongoose from 'mongoose';
 import dotenv from 'dotenv';
 import path from 'path';
 import User from './src/models/User';
+import fs from 'fs';
 
 // Load env
 dotenv.config({ path: path.join(__dirname, '.env') });
@@ -12,9 +13,7 @@ const checkAdmins = async () => {
         await mongoose.connect(process.env.MONGO_URI as string);
         console.log('Connected to DB');
 
-        import fs from 'fs';
 
-        // ... (inside checkAdmins)
         const admins = await User.find({ role: 'admin' });
         let output = `TOTAL ADMINS: ${admins.length}\n`;
 
